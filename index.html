@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TalentTrixx | Digital Candidate Onboarding</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#f8e7ff,#f3d6ff,#ffe7f4);
+min-height:100vh;
+
+}
+
+header{
+
+background:linear-gradient(90deg,#8d3dff,#d63384);
+padding:18px 40px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+color:white;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo svg{
+
+width:55px;
+height:55px;
+
+}
+
+.logo h1{
+
+font-size:30px;
+
+}
+
+.subtitle{
+
+font-size:14px;
+opacity:.9;
+
+}
+
+.container{
+
+width:90%;
+max-width:1100px;
+margin:35px auto;
+
+}
+
+.hero{
+
+background:white;
+border-radius:20px;
+padding:35px;
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.hero h2{
+
+font-size:34px;
+color:#7c1dc9;
+margin-bottom:15px;
+
+}
+
+.hero p{
+
+color:#666;
+line-height:1.8;
+
+}
+
+.progress{
+
+margin:30px 0;
+display:flex;
+gap:15px;
+
+}
+
+.step{
+
+flex:1;
+padding:15px;
+background:#ead7ff;
+text-align:center;
+border-radius:10px;
+font-weight:600;
+color:#7c1dc9;
+
+}
+
+.active{
+
+background:linear-gradient(90deg,#8d3dff,#d63384);
+color:white;
+
+}
+
+.section{
+
+margin-top:30px;
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+}
+
+.section h3{
+
+margin-bottom:25px;
+color:#7c1dc9;
+font-size:24px;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+
+}
+
+label{
+
+font-size:14px;
+font-weight:600;
+display:block;
+margin-bottom:8px;
+color:#555;
+
+}
+
+input,select,textarea{
+
+width:100%;
+padding:12px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:14px;
+
+}
+
+textarea{
+
+height:100px;
+
+}
+
+.upload{
+
+border:2px dashed #c27dff;
+padding:30px;
+text-align:center;
+border-radius:15px;
+background:#fcf8ff;
+
+}
+
+.upload input{
+
+margin-top:15px;
+
+}
+
+.review{
+
+background:#faf6ff;
+padding:25px;
+border-radius:15px;
+line-height:2;
+
+}
+
+button{
+
+background:linear-gradient(90deg,#8d3dff,#d63384);
+color:white;
+border:none;
+padding:16px 35px;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+margin-top:25px;
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:translateY(-2px);
+
+}
+
+footer{
+
+margin-top:50px;
+text-align:center;
+padding:20px;
+color:#666;
+
+}
+
+.note{
+
+background:#fff0fb;
+padding:20px;
+border-left:6px solid #d63384;
+border-radius:12px;
+margin-bottom:30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<svg viewBox="0 0 100 100">
+
+<circle cx="50" cy="50" r="45" fill="white"/>
+
+<path d="M50 20 L70 45 L60 45 L60 75 L40 75 L40 45 L30 45 Z" fill="#d63384"/>
+
+<circle cx="50" cy="20" r="8" fill="#8d3dff"/>
+
+</svg>
+
+<div>
+
+<h1>TalentTrixx</h1>
+
+<div class="subtitle">Digital Recruitment Platform</div>
+
+</div>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="hero">
+
+<h2>Welcome to TalentTrixx 👋</h2>
+
+<p>
+
+Congratulations on being shortlisted!
+
+Instead of filling lengthy PDF forms manually, complete your application digitally in just a few minutes.
+
+Our platform helps reduce errors, speeds up processing, and allows our recruitment team to review your information instantly.
+
+</p>
+
+</div>
+
+<div class="progress">
+
+<div class="step active">1. Application Form</div>
+
+<div class="step">2. Upload Documents</div>
+
+<div class="step">3. Review & Submit</div>
+
+</div>
+
+<div class="section">
+
+<h3>Application Form</h3>
+
+<div class="grid">
+
+<div>
+
+<label>Full Name</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>NRIC / Passport No.</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Email Address</label>
+
+<input type="email">
+
+</div>
+
+<div>
+
+<label>Phone Number</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Date of Birth</label>
+
+<input type="date">
+
+</div>
+
+<div>
+
+<label>Gender</label>
+
+<select>
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Prefer not to say</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Nationality</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Marital Status</label>
+
+<select>
+
+<option>Single</option>
+
+<option>Married</option>
+
+<option>Others</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Current Address</label>
+
+<textarea></textarea>
+
+</div>
+
+<div>
+
+<label>Highest Education</label>
+
+<select>
+
+<option>SPM</option>
+
+<option>Diploma</option>
+
+<option>Degree</option>
+
+<option>Master</option>
+
+<option>PhD</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>University / College</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Course</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Current Employer</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Current Position</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Employment Period</label>
+
+<input type="text" placeholder="Jan 2022 - Present">
+
+</div>
+
+<div>
+
+<label>Current Salary</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Expected Salary</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Notice Period</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Emergency Contact Name</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Emergency Contact Number</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Emergency Contact Relationship</label>
+
+<input type="text">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h3>Upload Supporting Documents</h3>
+
+<div class="upload">
+
+<h4>Upload Required Documents</h4>
+
+<p>Please upload clear copies of the following:</p>
+
+<br>
+
+<input type="file">
+
+<br><br>
+
+<ul style="text-align:left;display:inline-block;line-height:2;color:#555;">
+
+<li>✅ NRIC (Front & Back)</li>
+
+<li>✅ Resume / CV</li>
+
+<li>✅ Latest Education Certificate</li>
+
+<li>✅ Academic Transcript</li>
+
+<li>✅ Latest Payslip (Optional)</li>
+
+<li>✅ Professional Certificates (Optional)</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h3>Review & Submit</h3>
+
+<div class="review">
+
+✔ Please ensure all information entered is accurate.<br>
+
+✔ Double-check spellings of your name and identification number.<br>
+
+✔ Ensure uploaded documents are clear and readable.<br>
+
+✔ Once submitted, our recruitment team will begin processing your onboarding documents.
+
+</div>
+
+<center>
+
+<button>
+
+Submit Application
+
+</button>
+
+</center>
+
+</div>
+
+<footer>
+
+Made with ❤️ by TalentTrixx Recruitment Platform
+
+</footer>
+
+</div>
+<elevenlabs-convai agent-id="agent_0701kwb9ahy1en1s6mfvb7dkt2z6"></elevenlabs-convai><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script> 
+</body>
+</html>
